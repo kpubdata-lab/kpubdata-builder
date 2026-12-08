@@ -38,7 +38,7 @@ dependencies = [
   # operator's keys out of a request (#990, kpubdata#780). Pin to the 0.10 line; compat
   # policy: #213.
   "kpubdata>=0.10.0,<0.11",
-  "cryptography>=50,<51",
+  "cryptography>=50,<52",
   # The tabular engine the DuckDB migration moves to (ADR 0021, #866). 1.2.0 is the first
   # release with every sandbox setting the query profile needs — allowed_paths,
   # allowed_directories, lock_configuration, enable_external_access,
